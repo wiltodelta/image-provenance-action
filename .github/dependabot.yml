@@ -9,6 +9,10 @@ updates:
     labels:
       - "dependencies"
       - "docker"
+    # remove-ai-watermarks requires Python below 3.15; lift this once it supports 3.15.
+    ignore:
+      - dependency-name: "python"
+        versions: [">=3.15"]
 
   - package-ecosystem: "github-actions"
     directory: "/"

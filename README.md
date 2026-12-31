@@ -37,4 +37,4 @@ Each image gets one `remove-ai-watermarks identify --no-visible --json` invocati
 
 ## Verify locally
 
-With Python 3.12 and the CLI version from the Dockerfile on PATH, run `python3.12 -B test_action.py -v`. Tests generate temporary images. Run `actionlint .github/workflows/test.yml` to check the smoke workflow. It expects this package at the repository root and exercises Docker on Linux.
+With the Python and CLI versions from the Dockerfile on PATH, run `python3 -B test_action.py -v`. Tests generate temporary images. Run `actionlint .github/workflows/test.yml` to check the smoke workflow. It expects this package at the repository root and exercises Docker on Linux.
